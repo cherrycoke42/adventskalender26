@@ -1,0 +1,193 @@
+body {
+    background: #72967b;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-family: Arial;
+}
+
+#calendar {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 128px);
+
+    gap: 30px;
+
+    justify-content: center;
+
+    margin-top: 30px;
+}
+
+.door {
+    width: 128px;
+    height: 128px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+
+    cursor: pointer;
+}
+
+.door.locked {
+    background-image: url("/gfx/door_locked.png");
+}
+
+.door.available {
+    background-image: url("/gfx/door_available.png");
+}
+
+.door.opened {
+    background-image: url("/gfx/door_opened.png");
+}
+
+.door-number {
+
+    color: white;
+
+    font-size: 1.2rem;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    margin-bottom: 3px;
+}
+/* Modal background */
+
+.modal {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.7);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+/* Actual popup */
+
+.modal-content {
+
+    background: #ffffff;
+
+    color: #222;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    border: 5px solid #b91c1c;
+
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+
+    max-width: 600px;
+    width: 90%;
+
+    position: relative;
+
+    text-align: left;
+}
+
+/* Hidden state */
+
+.hidden {
+    display: none !important;
+}
+
+/* Close button */
+
+#close-modal {
+
+    position: absolute;
+
+    top: 10px;
+    right: 15px;
+
+    cursor: pointer;
+
+    font-size: 2rem;
+
+    font-weight: bold;
+}
+
+/* Hover effect */
+
+#close-modal:hover {
+    color: crimson;
+}
+
+.door-container {
+
+    width: 128px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+#trophy-case {
+
+    margin: 40px auto;
+
+    width: 600px;
+
+    max-width: 90%;
+}
+
+#achievements {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    justify-content: center;
+}
+
+.achievement {
+
+    background: #1e293b;
+
+    border: 2px solid gold;
+
+    border-radius: 10px;
+
+    padding: 10px 15px;
+
+    min-width: 150px;
+}
+
+.achievement-icon {
+
+    font-size: 2rem;
+
+    margin-bottom: 5px;
+}
+
+#modal-body {
+    white-space: pre-line;
+}

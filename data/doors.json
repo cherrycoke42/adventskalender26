@@ -1,0 +1,144 @@
+[
+  {
+    "day": 1,
+    "title": "Hallo!",
+    "content": "Herzlich willkommen zum Adventskalender 2026! Hinter den Türchen verstecken sich kurze Hinweise. Zusammen ergeben sie einen Passcode, den du am 23. einlösen kannst.\n Das Password ist 21-stellig und enthält keine Leerzeichen."
+  },
+  {
+    "day": 2,
+    "title": "Wenn du ein Lieblingskind hättest, wer wäre das wohl?",
+    "type": "",
+    "content": "A: Lexi \n B: Toni\n C: Caspar \n Q: Quentin "
+  },
+    {
+    "day": 3,
+    "title": "Was studiert Toni?",
+    "type": "",
+    "content": "R: Biologie \n M: Informatik \n F: Wirtschaftsinformatik \n S: Mathe"
+  },
+    {
+    "day": 4,
+    "title": "Welches Spiel möchte Toni nicht mehr spielen?",
+    "type": "",
+    "content": "B: Skyrim \n O: Diablo \n P: Candy Crush \n E: Tabu"
+  },
+    {
+    "day": 5,
+    "title": "Wieviele Kameras möchte Lexi gerne an ihrem Handy haben?",
+    "type": "",
+    "content": "R: 3 \n Z: 1 \n L: 2 \n X: 0"
+  },
+    {
+    "day": 6,
+    "title": "Fröhlichen Nikolaus!",
+    "type": "",
+    "content": "Weil heute Nikolaus ist, gibt es einen Hinweis umsonst: \n Das nächste Zeichen im Passwort ist R."
+  },
+    {
+    "day": 7,
+    "type": "Was hat Tim mit dem Boot in GTA VI überfahren?",
+    "title": "Welcome!",
+    "content": "Y: Eine Möwe \n A: Eine alte Oma \n F: Einen Baum \n P: Ein anderes Boot"
+  },
+    {
+    "day": 8,
+    "title": "Wieviele Zeichen hast du dir bisher für das Passwort notiert?",
+    "type": "",
+    "content": "T: Keine \n K: Sieben \n C: Sechs \n F: Neun"
+  },
+    {
+    "day": 9,
+    "title": "Was machen wir zu Weihnachten?",
+    "type": "",
+    "content": "H: Den Weihnachtsfilm gucken \n D: Einen Marathon laufen \n T: In die Kirche gehen \n U: Oma und Opa besuchen"
+  },
+    {
+    "day": 10,
+    "title": "Welche Taste mag ein Pirat am Computer am liebsten?",
+    "type": "",
+    "content": "F: Keine, er kann sich keinen leistn. \n R: Die Enter Taste!"
+  },
+    {
+    "day": 11,
+    "title": "Was für ein Wochentag ist heute?",
+    "type": "",
+    "content": "I: Freitag \n G: Donnerstag \n L: Montag \n D: Sonntag"
+  },
+  {
+    "day": 12,
+    "title": "Welches Buch haben Toni und Lexi beide gekauft?",
+    "type": "",
+    "content": "S: The Baby Dragon Bookshop \n U: C programmieren lernen für Dummies"
+  },
+    {
+    "day": 13,
+    "title": "Was ist ein Rentier?",
+    "type": "",
+    "content": "B: Ein Reptiel \n T: Ein Säugetier \n Z: Drei Waschbären in einem Pelzmantel"
+  },
+    {
+    "day": 14,
+    "title": "Wann ist der 4. Advent?",
+    "type": "",
+    "content": "M: Am 20. \n H: Am 21. \n I: Am 15. \n J: Heute"
+  },
+    {
+    "day": 15,
+    "title": "Wieviel ist 6*7?",
+    "type": "",
+    "content": "A: 42 \n I: 45 \n P: 10 \n O: 49"
+  },
+    {
+    "day": 16,
+    "title": "Wie heißt das Endstück vom Brot?",
+    "type": "",
+    "content": "F: Kanten \n S: Knust"
+  },
+    {
+    "day": 17,
+    "title": "Freust du dich auf Weihnachten?",
+    "type": "",
+    "content": "H: Ja natürlich! \n G: Nein."
+  },
+    {
+    "day": 18,
+    "title": "Wieviele Zeichen hat das geheime Passwort insgesamt?",
+    "type": "",
+    "content": "O: 21 \n P: 24 \n H: 23 \n S: 20"
+  },
+    {
+    "day": 19,
+    "title": "Gratis Hinweis",
+    "type": "",
+    "content": "Das nächste Zeichen ist: H\n Wie in 'H'ab dich lieb!"
+  },
+    {
+    "day": 20,
+    "title": "Was haben Tim und Toni sich letztes Jahr zu Weihnachten gewünscht?",
+    "type": "",
+    "content": "O: Einen Staubsauger \n P: Einen kabellosen Staubsauger \n I: Ein Whiteboard \n H: Nichts, sie waren wunschlos glücklich."
+    },
+        {
+    "day": 21,
+    "title": "Noch drei mal schlafen bis Weihnachten!",
+    "type": "",
+    "content": "Der Hinweis für heute ist: H"
+    },
+        {
+    "day": 22,
+    "title": "Ich hoffe, du hast dir deine Antworten notiert ;)",
+    "type": "",
+    "content": "Der letzte Buchstabe des Passworts ist: O"
+    },
+        {
+    "day": 23,
+    "title": "Geheimer Preis",
+    "type": "quiz"
+    },
+        {
+    "day": 24,
+    "title": "Weihnachten",
+    "type": "",
+    "content": "Fröhlichen Heilig-Morgen! Ich hab dich ganz doll lieb!"
+    }
+]
