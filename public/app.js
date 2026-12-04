@@ -23,10 +23,10 @@ async function loadCalendar() {
 
     calendar.innerHTML = "";
 
-    const today = 24;
+    //const today = 24;
 
-    // const today =
-    //     new Date().getDate();
+    const today =
+         new Date().getDate();
 
     for (let i = 1; i <= 24; i++) {
 
